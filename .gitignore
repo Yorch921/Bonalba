@@ -1,0 +1,14 @@
+# Dependencias
+node_modules/
+
+# Variables de entorno (secretos)
+.env
+
+# Build generado
+dist/
+
+# Supabase temporales
+supabase/.temp/
+
+# Configuración local del editor
+.vscode/
